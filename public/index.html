@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Marketing exam prep</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <p class="eyebrow">Marketing exam prep</p>
+          <h1>Study smarter for your next marketing exam.</h1>
+          <p class="sidebar-copy">
+            Review core concepts, flip through study prompts, and generate fresh
+            quiz questions when you want practice.
+          </p>
+        </div>
+
+        <nav class="nav-list" aria-label="Primary">
+          <button class="nav-link active" data-view="study-guide">
+            Study guide
+          </button>
+          <button class="nav-link" data-view="quiz-generator">
+            Quiz generator
+          </button>
+        </nav>
+      </aside>
+
+      <main class="main-content">
+        <section class="view active" id="study-guide-view">
+          <div class="section-header">
+            <div>
+              <p class="section-label">Study guide</p>
+              <h2>Core concepts at a glance</h2>
+            </div>
+          </div>
+
+          <div class="card controls-card">
+            <div class="control-group">
+              <label for="study-topic">Topic</label>
+              <select id="study-topic"></select>
+            </div>
+            <div class="control-group">
+              <label for="study-mode">Mode</label>
+              <select id="study-mode">
+                <option value="summary">Summary</option>
+                <option value="flashcards">Flashcards</option>
+                <option value="outline">Outline</option>
+                <option value="scenarios">Scenarios</option>
+              </select>
+            </div>
+          </div>
+
+          <div id="study-content" class="study-content"></div>
+        </section>
+
+        <section class="view" id="quiz-generator-view">
+          <div class="section-header">
+            <div>
+              <p class="section-label">Quiz generator</p>
+              <h2>Generate a fresh practice set</h2>
+            </div>
+          </div>
+
+          <div class="card controls-card quiz-form-card">
+            <div class="control-group">
+              <label for="quiz-topic">Topic</label>
+              <select id="quiz-topic">
+                <option>All Topics</option>
+                <option>Consumer Behavior</option>
+                <option>Product Management</option>
+                <option>Marketing Research</option>
+              </select>
+            </div>
+
+            <div class="control-group">
+              <label for="quiz-difficulty">Difficulty</label>
+              <select id="quiz-difficulty">
+                <option>Easy</option>
+                <option selected>Medium</option>
+                <option>Hard</option>
+              </select>
+            </div>
+
+            <div class="control-group slider-group">
+              <div class="slider-header">
+                <label for="quiz-count">Number of questions</label>
+                <span id="quiz-count-value">8</span>
+              </div>
+              <input
+                id="quiz-count"
+                type="range"
+                min="3"
+                max="15"
+                value="8"
+              />
+            </div>
+
+            <button id="generate-quiz-button" class="primary-button">
+              Generate quiz
+            </button>
+          </div>
+
+          <div id="quiz-status" class="status-message" aria-live="polite"></div>
+
+          <div id="quiz-area" class="quiz-area hidden">
+            <div class="card progress-card">
+              <div class="progress-topline">
+                <span id="progress-label">Question 1 of 8</span>
+                <span id="progress-score">Score: 0</span>
+              </div>
+              <div class="progress-track">
+                <div id="progress-fill" class="progress-fill"></div>
+              </div>
+            </div>
+
+            <div id="quiz-question-card" class="card question-card"></div>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="/app.js"></script>
+  </body>
+  </html>
