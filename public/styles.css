@@ -234,7 +234,8 @@ input[type="range"] {
   text-align: left;
   display: flex;
   flex-direction: column;
-  justify-content: space-between;
+  justify-content: center;
+  gap: 18px;
   transition: background-color 120ms ease, color 120ms ease;
 }
 

@@ -296,6 +296,360 @@ const studyData = {
   }
 };
 
+const questionBank = [
+  {
+    topic: "Consumer Behavior",
+    difficulty: "Easy",
+    question: "Which step in the consumer decision process happens when a shopper realizes their current phone no longer works for school and social use?",
+    choices: {
+      A: "Outlet selection",
+      B: "Problem recognition",
+      C: "Postpurchase evaluation",
+      D: "Alternative evaluation"
+    },
+    correctAnswer: "B",
+    explanation: "Problem recognition begins when consumers notice a gap between their current state and a desired state. The broken phone creates that gap."
+  },
+  {
+    topic: "Consumer Behavior",
+    difficulty: "Easy",
+    question: "What is an evoked set?",
+    choices: {
+      A: "All brands available in the market",
+      B: "The brands a consumer actively considers buying",
+      C: "The brands a retailer stocks most often",
+      D: "A list of brands recommended by influencers"
+    },
+    correctAnswer: "B",
+    explanation: "The evoked set is the smaller group of brands that makes it into serious consideration during evaluation."
+  },
+  {
+    topic: "Consumer Behavior",
+    difficulty: "Easy",
+    question: "Which attitude component reflects what a consumer knows or believes about a brand?",
+    choices: {
+      A: "Affective",
+      B: "Behavioral",
+      C: "Cognitive",
+      D: "Normative"
+    },
+    correctAnswer: "C",
+    explanation: "The cognitive component focuses on beliefs and knowledge, while affective concerns feelings and behavioral concerns actions or intentions."
+  },
+  {
+    topic: "Consumer Behavior",
+    difficulty: "Medium",
+    question: "A snack brand changes the size of its package slightly without most shoppers noticing. Which concept best explains this?",
+    choices: {
+      A: "Cognitive dissonance",
+      B: "Selective distortion",
+      C: "Just noticeable difference",
+      D: "Identification influence"
+    },
+    correctAnswer: "C",
+    explanation: "The just noticeable difference is the smallest change consumers can detect. If the change stays below that threshold, most people will not notice it."
+  },
+  {
+    topic: "Consumer Behavior",
+    difficulty: "Medium",
+    question: "A student buys designer headphones mainly for style and enjoyment rather than pure utility. Which need is dominant?",
+    choices: {
+      A: "Utilitarian",
+      B: "Normative",
+      C: "Functional",
+      D: "Hedonic"
+    },
+    correctAnswer: "D",
+    explanation: "Hedonic needs focus on pleasure, experience, and enjoyment rather than only practical problem solving."
+  },
+  {
+    topic: "Consumer Behavior",
+    difficulty: "Medium",
+    question: "Which type of reference group influence is strongest when a consumer follows advice because the group has credible expertise?",
+    choices: {
+      A: "Informational",
+      B: "Normative",
+      C: "Behavioral",
+      D: "Affective"
+    },
+    correctAnswer: "A",
+    explanation: "Informational influence happens when people accept information from others they see as knowledgeable or experienced."
+  },
+  {
+    topic: "Consumer Behavior",
+    difficulty: "Hard",
+    question: "After buying an expensive jacket, a consumer keeps searching reviews to feel better about the decision. Which concept is this behavior trying to reduce?",
+    choices: {
+      A: "Low involvement",
+      B: "Cognitive dissonance",
+      C: "Selective exposure",
+      D: "Outlet selection"
+    },
+    correctAnswer: "B",
+    explanation: "Cognitive dissonance is the discomfort felt after a decision, especially an expensive one. Reassurance seeking is a common response."
+  },
+  {
+    topic: "Consumer Behavior",
+    difficulty: "Hard",
+    question: "Which family role belongs to the person who actually uses the product after it has been purchased?",
+    choices: {
+      A: "Decider",
+      B: "Purchaser",
+      C: "User",
+      D: "Influencer"
+    },
+    correctAnswer: "C",
+    explanation: "The user is the person who consumes or uses the product, even if someone else influences or buys it."
+  },
+  {
+    topic: "Consumer Behavior",
+    difficulty: "Hard",
+    question: "A consumer only notices ads that match existing beliefs and ignores conflicting messages. Which perceptual process is most closely involved?",
+    choices: {
+      A: "Selective attention",
+      B: "Selective distortion",
+      C: "Selective retention",
+      D: "Operant conditioning"
+    },
+    correctAnswer: "B",
+    explanation: "Selective distortion involves interpreting information in ways that fit prior beliefs. Selective attention is noticing, while distortion is the biased interpretation."
+  },
+  {
+    topic: "Product Management",
+    difficulty: "Easy",
+    question: "Which service characteristic means a haircut cannot be stored for sale later if no customer books the time slot?",
+    choices: {
+      A: "Perishability",
+      B: "Intangibility",
+      C: "Inseparability",
+      D: "Heterogeneity"
+    },
+    correctAnswer: "A",
+    explanation: "Perishability means unused service capacity disappears if it is not used at the time it is available."
+  },
+  {
+    topic: "Product Management",
+    difficulty: "Easy",
+    question: "What is product mix width?",
+    choices: {
+      A: "The number of items within one product line",
+      B: "The number of different product lines a company offers",
+      C: "The total profit from one brand",
+      D: "The number of package sizes sold per SKU"
+    },
+    correctAnswer: "B",
+    explanation: "Product mix width refers to how many separate product lines a firm carries, not how many versions exist within one line."
+  },
+  {
+    topic: "Product Management",
+    difficulty: "Easy",
+    question: "What is an SKU?",
+    choices: {
+      A: "A brand promise statement",
+      B: "A unique identifier for a specific product item",
+      C: "A measure of brand loyalty",
+      D: "A stage in the product life cycle"
+    },
+    correctAnswer: "B",
+    explanation: "An SKU identifies a specific product variation, which helps with tracking inventory and sales."
+  },
+  {
+    topic: "Product Management",
+    difficulty: "Medium",
+    question: "Why might a company reduce product line depth?",
+    choices: {
+      A: "To increase heterogeneity",
+      B: "To avoid market research",
+      C: "To reduce complexity and focus on better-performing items",
+      D: "To make the product life cycle longer"
+    },
+    correctAnswer: "C",
+    explanation: "Reducing line depth can cut confusion, save shelf space, simplify operations, and shift focus to high-margin products."
+  },
+  {
+    topic: "Product Management",
+    difficulty: "Medium",
+    question: "Which stage of the product life cycle is usually marked by the fastest growth in sales?",
+    choices: {
+      A: "Introduction",
+      B: "Growth",
+      C: "Maturity",
+      D: "Decline"
+    },
+    correctAnswer: "B",
+    explanation: "The growth stage is when adoption expands rapidly and sales rise quickly as the product gains market acceptance."
+  },
+  {
+    topic: "Product Management",
+    difficulty: "Medium",
+    question: "A new snack version steals sales from the company's original snack instead of growing total sales. This is called:",
+    choices: {
+      A: "Commercialization",
+      B: "Cannibalization",
+      C: "Perishability",
+      D: "Brand extension"
+    },
+    correctAnswer: "B",
+    explanation: "Cannibalization occurs when a new offering takes sales away from an existing product in the same company."
+  },
+  {
+    topic: "Product Management",
+    difficulty: "Hard",
+    question: "Which new product development stage comes immediately after idea screening?",
+    choices: {
+      A: "Commercialization",
+      B: "Development",
+      C: "Business analysis",
+      D: "Test marketing"
+    },
+    correctAnswer: "C",
+    explanation: "The sequence is strategy, idea generation, idea screening, then business analysis before development begins."
+  },
+  {
+    topic: "Product Management",
+    difficulty: "Hard",
+    question: "Which service characteristic is best managed through employee training and standard procedures?",
+    choices: {
+      A: "Heterogeneity",
+      B: "Intangibility",
+      C: "Perishability",
+      D: "Inseparability"
+    },
+    correctAnswer: "A",
+    explanation: "Heterogeneity means service quality varies across employees or situations, so training and process control help reduce inconsistency."
+  },
+  {
+    topic: "Product Management",
+    difficulty: "Hard",
+    question: "Which answer best describes a core function of packaging?",
+    choices: {
+      A: "Only lowering production cost",
+      B: "Protecting the product while communicating value and supporting convenience",
+      C: "Replacing all brand equity efforts",
+      D: "Eliminating the need for distribution"
+    },
+    correctAnswer: "B",
+    explanation: "Packaging protects the product, supports branding, communicates benefits, and often improves convenience for use or storage."
+  },
+  {
+    topic: "Marketing Research",
+    difficulty: "Easy",
+    question: "Which research method is qualitative?",
+    choices: {
+      A: "Experiment",
+      B: "Survey",
+      C: "Focus group",
+      D: "A/B test"
+    },
+    correctAnswer: "C",
+    explanation: "Focus groups are qualitative because they gather open-ended insights and deeper discussion rather than primarily numeric measurement."
+  },
+  {
+    topic: "Marketing Research",
+    difficulty: "Easy",
+    question: "Which comes first in the marketing research process?",
+    choices: {
+      A: "Collect data",
+      B: "Define the problem",
+      C: "Present findings",
+      D: "Make the decision"
+    },
+    correctAnswer: "B",
+    explanation: "The first step is defining the real problem so the rest of the research is aimed at the right question."
+  },
+  {
+    topic: "Marketing Research",
+    difficulty: "Easy",
+    question: "About how many people are typically included in a focus group?",
+    choices: {
+      A: "2 to 4",
+      B: "5 to 7",
+      C: "8 to 12",
+      D: "15 to 20"
+    },
+    correctAnswer: "C",
+    explanation: "A focus group commonly includes around 8 to 12 participants, large enough for discussion but still manageable."
+  },
+  {
+    topic: "Marketing Research",
+    difficulty: "Medium",
+    question: "Which sampling method is a probability sample?",
+    choices: {
+      A: "Convenience sampling",
+      B: "Quota sampling",
+      C: "Snowball sampling",
+      D: "Stratified sampling"
+    },
+    correctAnswer: "D",
+    explanation: "Stratified sampling is probability-based because members are chosen using random selection within defined subgroups."
+  },
+  {
+    topic: "Marketing Research",
+    difficulty: "Medium",
+    question: "What is the difference between validity and reliability?",
+    choices: {
+      A: "Validity is consistency, reliability is speed",
+      B: "Validity is measuring the right thing, reliability is measuring it consistently",
+      C: "Validity is sample size, reliability is data type",
+      D: "Validity is qualitative, reliability is quantitative"
+    },
+    correctAnswer: "B",
+    explanation: "Validity asks whether the measure is accurate for the intended concept, while reliability asks whether the measure is stable and consistent."
+  },
+  {
+    topic: "Marketing Research",
+    difficulty: "Medium",
+    question: "In the McDonald's All-Day Breakfast case, what did the research reveal as the real issue?",
+    choices: {
+      A: "Prices were too low",
+      B: "Customers no longer liked breakfast food",
+      C: "Operational inefficiencies in the kitchen",
+      D: "The brand lacked awareness"
+    },
+    correctAnswer: "C",
+    explanation: "The research found that operations and kitchen workflow were the major problem, not just menu fatigue."
+  },
+  {
+    topic: "Marketing Research",
+    difficulty: "Hard",
+    question: "Which measurement scale has equal intervals but no true zero?",
+    choices: {
+      A: "Nominal",
+      B: "Ordinal",
+      C: "Interval",
+      D: "Ratio"
+    },
+    correctAnswer: "C",
+    explanation: "Interval scales have meaningful equal gaps between values, but zero does not represent a complete absence of the measured trait."
+  },
+  {
+    topic: "Marketing Research",
+    difficulty: "Hard",
+    question: "What does conjoint analysis help marketers understand?",
+    choices: {
+      A: "How operations should be staffed",
+      B: "Which combination of product attributes consumers value most",
+      C: "How to eliminate all sampling error",
+      D: "Whether a survey is valid or reliable"
+    },
+    correctAnswer: "B",
+    explanation: "Conjoint analysis estimates how consumers trade off attributes such as price, features, or brand when evaluating options."
+  },
+  {
+    topic: "Marketing Research",
+    difficulty: "Hard",
+    question: "A company compares two versions of an email subject line and tracks open rates. This is best described as:",
+    choices: {
+      A: "Ethnography",
+      B: "Depth interviewing",
+      C: "A/B testing",
+      D: "Judgment sampling"
+    },
+    correctAnswer: "C",
+    explanation: "A/B testing compares two controlled versions of something to measure which performs better on a chosen metric."
+  }
+];
+
 const appState = {
   currentView: "study-guide",
   quiz: {
@@ -322,6 +676,15 @@ const progressLabel = document.getElementById("progress-label");
 const progressScore = document.getElementById("progress-score");
 const progressFill = document.getElementById("progress-fill");
 
+function shuffle(array) {
+  const copy = [...array];
+  for (let i = copy.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
 function initStudyTopicOptions() {
   const topics = Object.keys(studyData);
   studyTopicSelect.innerHTML = topics
@@ -331,11 +694,9 @@ function initStudyTopicOptions() {
 
 function switchView(viewName) {
   appState.currentView = viewName;
-
   navButtons.forEach((button) => {
     button.classList.toggle("active", button.dataset.view === viewName);
   });
-
   document.querySelectorAll(".view").forEach((view) => {
     view.classList.toggle("active", view.id === `${viewName}-view`);
   });
@@ -375,7 +736,6 @@ function renderStudyGuide() {
               <button class="flashcard" data-card-index="${index}">
                 <span class="flashcard-tag">Tap to flip</span>
                 <strong>${card.front}</strong>
-                <p>${card.back}</p>
               </button>
             `
           )
@@ -385,13 +745,14 @@ function renderStudyGuide() {
 
     studyContent.querySelectorAll(".flashcard").forEach((card) => {
       const content = topicData.flashcards[Number(card.dataset.cardIndex)];
-      card.querySelector("p").hidden = true;
+      let flipped = false;
       card.addEventListener("click", () => {
-        const isFlipped = card.classList.toggle("flipped");
-        card.querySelector("strong").textContent = isFlipped
+        flipped = !flipped;
+        card.classList.toggle("flipped", flipped);
+        card.querySelector("strong").textContent = flipped
           ? content.back
           : content.front;
-        card.querySelector(".flashcard-tag").textContent = isFlipped
+        card.querySelector(".flashcard-tag").textContent = flipped
           ? "Tap to return"
           : "Tap to flip";
       });
@@ -446,6 +807,45 @@ function gradeFromPercent(percent) {
   return "F";
 }
 
+function getEligibleQuestions(topic, difficulty) {
+  return questionBank.filter((question) => {
+    const topicMatch = topic === "All Topics" || question.topic === topic;
+    const difficultyMatch = question.difficulty === difficulty;
+    return topicMatch && difficultyMatch;
+  });
+}
+
+function buildQuizSet(topic, difficulty, count) {
+  const exact = shuffle(getEligibleQuestions(topic, difficulty));
+  const topicPool = shuffle(
+    questionBank.filter(
+      (question) => topic === "All Topics" || question.topic === topic
+    )
+  );
+
+  const selected = [];
+  const seen = new Set();
+
+  exact.forEach((question) => {
+    if (selected.length < count) {
+      selected.push(question);
+      seen.add(question.question);
+    }
+  });
+
+  topicPool.forEach((question) => {
+    if (selected.length < count && !seen.has(question.question)) {
+      selected.push(question);
+      seen.add(question.question);
+    }
+  });
+
+  return selected.slice(0, count).map((question, index) => ({
+    ...question,
+    id: index + 1
+  }));
+}
+
 function renderQuizResults() {
   const total = appState.quiz.questions.length;
   const percent = Math.round((appState.quiz.score / total) * 100);
@@ -476,8 +876,8 @@ function renderQuizResults() {
                     <div class="review-item">
                       <strong>Missed question ${index + 1}</strong>
                       <p>${item.question}</p>
-                      <p>Your answer: ${item.selected} — ${item.choices[item.selected]}</p>
-                      <p>Correct answer: ${item.correctAnswer} — ${item.choices[item.correctAnswer]}</p>
+                      <p>Your answer: ${item.selected} - ${item.choices[item.selected]}</p>
+                      <p>Correct answer: ${item.correctAnswer} - ${item.choices[item.correctAnswer]}</p>
                       <p>${item.explanation}</p>
                     </div>
                   `
@@ -491,12 +891,10 @@ function renderQuizResults() {
     </article>
   `;
 
-  document
-    .getElementById("restart-quiz-button")
-    .addEventListener("click", () => {
-      quizArea.classList.add("hidden");
-      quizStatus.textContent = "Choose your settings and generate a new quiz.";
-    });
+  document.getElementById("restart-quiz-button").addEventListener("click", () => {
+    quizArea.classList.add("hidden");
+    quizStatus.textContent = "Choose your settings and generate a new quiz.";
+  });
 }
 
 function renderQuizQuestion() {
@@ -509,7 +907,7 @@ function renderQuizQuestion() {
 
   quizQuestionCard.innerHTML = `
     <div>
-      <p class="section-label">${question.topic}</p>
+      <p class="section-label">${question.topic} · ${question.difficulty}</p>
       <h3>${question.question}</h3>
       <div class="choice-grid">
         ${Object.entries(question.choices)
@@ -580,45 +978,31 @@ function renderQuizQuestion() {
   });
 }
 
-async function generateQuiz() {
-  quizStatus.textContent = "Generating your quiz...";
-  generateQuizButton.disabled = true;
-  quizArea.classList.add("hidden");
+function generateQuiz() {
+  const topic = quizTopicSelect.value;
+  const difficulty = quizDifficultySelect.value;
+  const count = Number(quizCountInput.value);
+  const questions = buildQuizSet(topic, difficulty, count);
 
-  try {
-    const response = await fetch("/api/quiz", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json"
-      },
-      body: JSON.stringify({
-        topic: quizTopicSelect.value,
-        difficulty: quizDifficultySelect.value,
-        count: Number(quizCountInput.value)
-      })
-    });
-
-    const data = await response.json();
-
-    if (!response.ok) {
-      throw new Error(data.error || "Quiz generation failed.");
-    }
-
-    appState.quiz = {
-      questions: data.questions,
-      currentIndex: 0,
-      score: 0,
-      answers: []
-    };
-
-    quizStatus.textContent = "Quiz ready.";
-    quizArea.classList.remove("hidden");
-    renderQuizQuestion();
-  } catch (error) {
-    quizStatus.textContent = error.message;
-  } finally {
-    generateQuizButton.disabled = false;
+  if (questions.length < 3) {
+    quizStatus.textContent = "Not enough questions are available for that filter yet. Try another difficulty or topic.";
+    quizArea.classList.add("hidden");
+    return;
   }
+
+  appState.quiz = {
+    questions,
+    currentIndex: 0,
+    score: 0,
+    answers: []
+  };
+
+  quizStatus.textContent =
+    questions.length < count
+      ? `Quiz ready. Showing ${questions.length} questions because the current filter has a smaller bank.`
+      : "Quiz ready.";
+  quizArea.classList.remove("hidden");
+  renderQuizQuestion();
 }
 
 navButtons.forEach((button) => {

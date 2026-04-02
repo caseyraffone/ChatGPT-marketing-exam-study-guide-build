@@ -1,55 +1,36 @@
 # Marketing exam prep web app
 
-This project is a full-stack marketing exam prep app with:
+This project is now a static study app that is easy to share with classmates.
 
-- A hardcoded study guide that opens first
-- A quiz generator powered by the OpenAI API through a backend proxy
-- A single-page frontend served by Express
+It includes:
+
+- A study guide that opens first
+- Summary, flashcards, outline, and scenario modes
+- A built-in quiz bank with topic filters, difficulty filters, scoring, explanations, and review
+- No backend, no API key, and no login required
 
 ## Run locally
 
-1. Install dependencies:
+Open [index.html](./index.html) in Chrome, or use any simple local static server if you prefer.
 
-   ```bash
-   npm install
-   ```
+## Publish with GitHub Pages
 
-2. Create a `.env` file in the project root:
+1. Push the repo to GitHub.
+2. In the repository, open `Settings`.
+3. Click `Pages`.
+4. Under `Build and deployment`, choose:
+   - Source: `Deploy from a branch`
+   - Branch: `main`
+   - Folder: `/ (root)`
+5. Click `Save`.
+6. Wait about 1 to 3 minutes for GitHub Pages to publish the site.
 
-   ```env
-   OPENAI_API_KEY=your_real_key_here
-   OPENAI_MODEL=gpt-4.1-mini
-   PORT=3000
-   ```
+Your site URL will look like:
 
-3. Start the app:
-
-   ```bash
-   npm start
-   ```
-
-4. Open [http://localhost:3000](http://localhost:3000)
-
-## Deploy free on Render
-
-1. Push this project to your GitHub repo.
-2. In Render, choose **New +** then **Web Service**.
-3. Connect your GitHub repo and select this project.
-4. Use these settings:
-   - Runtime: `Node`
-   - Build Command: `npm install`
-   - Start Command: `npm start`
-5. Add an environment variable in Render:
-   - Key: `OPENAI_API_KEY`
-   - Value: your real OpenAI API key
-6. Optional environment variable:
-   - Key: `OPENAI_MODEL`
-   - Value: `gpt-4.1-mini`
-7. Deploy the service. Render will provide a public URL your classmates can open in Chrome without logging in.
+`https://caseyraffone.github.io/ChatGPT-marketing-exam-study-guide-build/`
 
 ## Notes
 
-- The API key stays on the server and never reaches the browser.
-- The study guide content is hardcoded in `public/app.js`.
-- The quiz route lives at `POST /api/quiz`.
-- The quiz route now calls OpenAI's API and requests structured JSON output for more reliable parsing.
+- The study guide content and quiz bank live in `public/app.js`.
+- The main page is `index.html`.
+- The old Express files are still in the repo, but they are not needed for GitHub Pages.
